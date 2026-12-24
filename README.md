@@ -1,6 +1,6 @@
 # Politica de confidențialitate — PRAM – Raport priză de pământ
 
-Ultima actualizare: 20 decembrie 2026
+Ultima actualizare: 24 decembrie 2026
 
 Aplicația **PRAM – Raport priză de pământ** (`ro.cristiancasapu.pram`) face raportul de încercare a prizei de pământ pe telefonul electricianului. Dezvoltator: Cristian Casapu. Aplicația nu are cont și nu are server propriu.
 
@@ -17,14 +17,19 @@ Numele, adresele, datele de pe actul de identitate, valorile măsurate și rapoa
 
 | Către | Ce se trimite | Când |
 |---|---|---|
-| ANM (meteoromania.ro) | O cerere pentru starea vremii, fără date despre tine sau client | La pasul „Vremea” al raportului |
-| Open-Meteo (open-meteo.com) | Coordonatele locului măsurării | La pasul „Vremea”, pentru umiditatea și temperatura solului |
+| ANM (meteoromania.ro) | O cerere pentru starea vremii, fără date despre tine sau client | La pasul „Obiectiv și vreme”, când se citește vremea |
+| Open-Meteo (open-meteo.com) | Coordonatele locului măsurării | La pasul „Obiectiv și vreme”, când se citește vremea, pentru umiditatea și temperatura solului |
 | OpenStreetMap Nominatim | Coordonatele locului măsurării | Când ceri adresa din GPS |
 | ANAF (webservicesp.anaf.ro) | Codul fiscal (CUI) al firmei beneficiare | Când cauți o firmă după CUI |
 | Google Play | Cumpărarea și verificarea abonamentului | Când cumperi sau restaurezi abonamentul |
 | Google AdMob | Datele obișnuite pentru reclame: ID-ul de publicitate, informații despre dispozitiv, adresa IP, afișările și atingerile reclamelor | Doar în varianta gratuită, după acordul tău acolo unde legea îl cere |
 
-Locația se citește o singură dată, cu aplicația deschisă, doar când o ceri. Aplicația nu folosește locația în fundal.
+Locația se citește doar cu aplicația deschisă:
+
+- automat, când deschizi pasul „Obiectiv și vreme” al unui raport care nu are încă vremea completată, pentru vreme și starea solului; la fel când apeși „Reia” sau alegi altă dată;
+- când ceri adresa din GPS.
+
+Poți refuza permisiunea pentru locație și poți completa manual adresa și condițiile. Aplicația nu folosește locația în fundal.
 
 ## Reclamele
 
